@@ -1,0 +1,1 @@
+# Transcript - User asked for a kitchen perfumery inspired-by recipe entry for make.fun. Assistant drafted a 50g coffee-vanilla formula with jasmine, orange blossom, pear, pink pepper, patchouli and cedar, plus maceration, filtering, curing and patch-test safety notes. User authorized creating this public repository and submitting the free entry.
